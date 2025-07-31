@@ -1,5 +1,5 @@
 import React from "react";
-import { Image, Text, TouchableOpacity, View } from "react-native";
+import { Image, PermissionsAndroid, Platform, Text, TouchableOpacity, View } from "react-native";
 import { TextInput } from "react-native-gesture-handler";
 import { fingerprint } from "./assets";
 import { useNavigation } from '@react-navigation/native';
@@ -10,6 +10,39 @@ import { useNavigation } from '@react-navigation/native';
 
 const LoginScreen = () =>{
     const navigation = useNavigation();
+
+
+  const goToSignUpScreen = async () => {
+  let granted = PermissionsAndroid.RESULTS.GRANTED; // default for non-Android
+
+  if (Platform.OS === 'android') {
+    try {
+      granted = await PermissionsAndroid.request(
+        PermissionsAndroid.PERMISSIONS.ACCESS_FINE_LOCATION,
+        {
+          title: 'Location Permission',
+          message: 'This app needs access to your location for sign-up process.',
+          buttonNeutral: 'Ask Me Later',
+          buttonNegative: 'Cancel',
+          buttonPositive: 'OK',
+        }
+      );
+    } catch (err) {
+      console.warn(err);
+      return;
+    }
+  }
+
+  if (granted === PermissionsAndroid.RESULTS.GRANTED) {
+    // Permission granted, navigate to SignUp screen
+    navigation.navigate('SignUpScreen');
+  } else {
+    // Permission denied
+    console.log('Location permission denied');
+  }
+};
+
+    
 return (
  <View style ={{
     backgroundColor:'white',
@@ -82,7 +115,9 @@ style ={{
     <Text style = {{color : 'white' , fontWeight: "400" , fontSize:14}}>Sign In</Text>
 </TouchableOpacity>
 <TouchableOpacity onPress={() => {
-          navigation.navigate('SignUpScreen');
+        
+          goToSignUpScreen()
+
         }}
 style ={{
     height : 45,

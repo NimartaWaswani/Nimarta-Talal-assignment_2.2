@@ -44,6 +44,8 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
+  include("C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/arm64-v8a/RNCGeolocationSpec_autolinked_build/cmake_install.cmake")
+  include("C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/arm64-v8a/rnpicker_autolinked_build/cmake_install.cmake")
   include("C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/arm64-v8a/rngesturehandler_codegen_autolinked_build/cmake_install.cmake")
   include("C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/arm64-v8a/safeareacontext_autolinked_build/cmake_install.cmake")
   include("C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/arm64-v8a/rnscreens_autolinked_build/cmake_install.cmake")
