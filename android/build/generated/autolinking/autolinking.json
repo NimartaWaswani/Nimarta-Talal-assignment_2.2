@@ -189,6 +189,31 @@
         }
       }
     },
+    "react-native-localize": {
+      "root": "C:\\Users\\nimarta.waswani\\Desktop\\Fb\\node_modules\\react-native-localize",
+      "name": "react-native-localize",
+      "platforms": {
+        "ios": {
+          "podspecPath": "C:\\Users\\nimarta.waswani\\Desktop\\Fb\\node_modules\\react-native-localize\\RNLocalize.podspec",
+          "version": "3.5.1",
+          "configurations": [],
+          "scriptPhases": []
+        },
+        "android": {
+          "sourceDir": "C:\\Users\\nimarta.waswani\\Desktop\\Fb\\node_modules\\react-native-localize\\android",
+          "packageImportPath": "import com.zoontek.rnlocalize.RNLocalizePackage;",
+          "packageInstance": "new RNLocalizePackage()",
+          "buildTypes": [],
+          "libraryName": "RNLocalizeSpec",
+          "componentDescriptors": [],
+          "cmakeListsPath": "C:/Users/nimarta.waswani/Desktop/Fb/node_modules/react-native-localize/android/build/generated/source/codegen/jni/CMakeLists.txt",
+          "cxxModuleCMakeListsModuleName": null,
+          "cxxModuleCMakeListsPath": null,
+          "cxxModuleHeaderName": null,
+          "isPureCxxDependency": false
+        }
+      }
+    },
     "react-native-safe-area-context": {
       "root": "C:\\Users\\nimarta.waswani\\Desktop\\Fb\\node_modules\\react-native-safe-area-context",
       "name": "react-native-safe-area-context",

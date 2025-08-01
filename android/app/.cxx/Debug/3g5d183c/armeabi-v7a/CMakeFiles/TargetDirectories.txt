@@ -10,6 +10,9 @@ C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/
 C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/rngesturehandler_codegen_autolinked_build/CMakeFiles/react_codegen_rngesturehandler_codegen.dir
 C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/rngesturehandler_codegen_autolinked_build/CMakeFiles/edit_cache.dir
 C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/rngesturehandler_codegen_autolinked_build/CMakeFiles/rebuild_cache.dir
+C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/RNLocalizeSpec_autolinked_build/CMakeFiles/react_codegen_RNLocalizeSpec.dir
+C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/RNLocalizeSpec_autolinked_build/CMakeFiles/edit_cache.dir
+C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/RNLocalizeSpec_autolinked_build/CMakeFiles/rebuild_cache.dir
 C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
 C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
 C:/Users/nimarta.waswani/Desktop/Fb/android/app/.cxx/Debug/3g5d183c/armeabi-v7a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir

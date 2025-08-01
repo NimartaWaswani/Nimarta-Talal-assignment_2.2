@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native';
 import ProfileScreen from './src/ProfileScreen';
 import LoginScreen from './src/LoginScreen';
 import SignUpScreen from './src/SignUpScreen';
+import DashboardScreen from './src/DashboardScreen';
 
 const Stack = createStackNavigator();
 
@@ -17,6 +18,7 @@ function App() {
           <Stack.Screen name="ProfileScreen" component={ProfileScreen} />
           <Stack.Screen name="LoginScreen" component={LoginScreen} />
           <Stack.Screen name="SignUpScreen" component={SignUpScreen} />
+          <Stack.Screen name="DashboardScreen" component={DashboardScreen} />
         </Stack.Navigator>
       </NavigationContainer>
     </SafeAreaView>
